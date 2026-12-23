@@ -1074,44 +1074,13 @@ html {
 .arch-bar.is-after { color: var(--ink); font-weight: 500; }
 .arch-bar.is-after i { background: var(--signal); }
 
-.arch-flow ol { list-style: none; margin: 0; padding: 0; }
-.arch-flow li {
-   position: relative;
-   padding: 0 0 20px 26px;
-   font-size: 0.88rem;
-   color: var(--ink-soft);
+.arch-graph { margin: 0 0 24px; padding: 32px 20px; }
+.arch-graph div { overflow-x: auto; }
+.arch-graph div:focus-visible { outline: 2px solid var(--ink); outline-offset: 6px; }
+.arch-graph img { display: block; width: 100%; min-width: 960px; height: auto; }
+@media (min-width: 1200px) {
+   .arch-graph { margin-inline: -44px; }
 }
-.arch-flow li::before {
-   content: '';
-   position: absolute;
-   left: 0;
-   top: 6px;
-   width: 10px;
-   height: 10px;
-   border-radius: 50%;
-   background: var(--ink);
-}
-.arch-flow li::after {
-   content: '';
-   position: absolute;
-   left: 4px;
-   top: 16px;
-   bottom: -6px;
-   width: 2px;
-   background: hsl(220, 12%, 80%);
-}
-.arch-ends li:last-child { padding-bottom: 0; }
-.arch-ends li:last-child::after { display: none; }
-.arch-flow b { display: block; font-weight: 500; color: var(--ink); }
-.arch-flow > ol > li:last-child::after { bottom: 0; }
-.arch-ends {
-   display: grid;
-   grid-template-columns: repeat(2, minmax(0, 1fr));
-   gap: 28px;
-   border-top: 2px solid hsl(220, 12%, 80%);
-   padding-top: 18px;
-}
-.arch-ends p { margin: 0 0 14px; font-size: 0.82rem; font-weight: 500; color: var(--signal-ink); }
 
 .arch-feature .arch-facts { margin-bottom: 0; }
 .arch-feature h3 { margin: 0 0 10px; font-size: 1.25rem; font-weight: 600; letter-spacing: -0.01em; color: var(--ink); }
@@ -1119,6 +1088,5 @@ html {
 .arch-feature h3 a:hover { color: var(--signal-ink); }
 
 @media (max-width: 600px) {
-   .arch-ends { grid-template-columns: minmax(0, 1fr); }
    .arch-facts { gap: 12px; }
 }
