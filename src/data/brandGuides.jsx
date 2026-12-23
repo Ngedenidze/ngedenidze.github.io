@@ -215,7 +215,7 @@ export const guides = [
     showcase: {
       intro: 'How WOX shows up across the landing site, the POS terminal, and operator apps. Real assets are wired in; placeholders mark where final screens go.',
       steps: [
-        { copy: 'The marketing surface — serious infrastructure, not a SaaS template.', devices: [{ device: 'browser', img: '/brands/wox/og.png', label: 'Landing / social' }] },
+        { copy: 'The marketing surface — serious infrastructure, not a SaaS template.', devices: [{ device: 'browser', img: '/brands/wox/og.jpg', label: 'Landing / social' }] },
         { copy: 'The POS terminal and product screens — UI as proof.', devices: [{ device: 'browser', img: '/brands/wox/pos.png', label: 'POS screen' }] },
         { copy: 'The operator mobile app and the floor-tablet view — pre-framed renders sit bare on the stage.', devices: [{ device: 'phone', bare: true, img: '/brands/wox/wox-mobile.png', alt: 'WOX operator mobile app' }, { device: 'tablet', bare: true, img: '/brands/wox/wox-ipad.png', alt: 'WOX tablet table management view' }] },
       ],

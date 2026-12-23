@@ -6,12 +6,14 @@ Software engineer crafting backend, AI, and full-stack systems. This repository 
 
 ## Work
 
+**[Wox: Production POS & AI Architecture](https://ngedenidze.github.io/work/wox-architecture/)**: how the till and the AI assistant are built, with measured latency before and after.
+
 Select a preview to open its case study.
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://ngedenidze.github.io/work/wox"><img src="public/brands/wox/og.png" alt="WOX POS dashboard preview" width="100%"></a>
+      <a href="https://ngedenidze.github.io/work/wox"><img src="public/brands/wox/og.jpg" alt="WOX: POS system and management software for restaurants, bars and cafés" width="100%"></a>
       <h3>WOX</h3>
       <p><b>Restaurant operating system</b><br>Chief Architect · Product Vision · Brand Design<br>2025 — Present</p>
       <p>AI-powered restaurant operating system spanning POS, inventory, purchasing, supplier workflows, analytics, and an operational AI assistant.</p>

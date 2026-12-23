@@ -35,6 +35,24 @@ export default function Home() {
       <main className="home-main">
           <section id="work" className="home-section">
             <h2 className="section-heading">Work</h2>
+            <article className="studio-block home-work-block arch-feature">
+              <p className="studio-label">
+                <b>architecture</b> &nbsp;<span>— wox</span>
+              </p>
+              <h3><Link to="/work/wox-architecture">Wox: Production POS &amp; AI Architecture</Link></h3>
+              <p className="studio-desc">
+                How the till and the AI assistant are built, and what was
+                measured. Median PIN login went from 1,681 ms to 204 ms.
+              </p>
+              <Showcase>
+                <dl className="stage-card tile arch-facts">
+                  <div><dt>venues</dt><dd>8</dd></div>
+                  <div><dt>orders a day</dt><dd>200+</dd></div>
+                  <div><dt>closed orders since July</dt><dd>12,000+</dd></div>
+                </dl>
+              </Showcase>
+              <Link className="project-caselink" to="/work/wox-architecture">read the architecture case study →</Link>
+            </article>
             <div className="projects-list">
               {works.map((w) => (
                 <Reveal as="article" className="studio-block home-work-block" key={w.slug}>

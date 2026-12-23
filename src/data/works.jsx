@@ -27,8 +27,8 @@ export const works = [
       <Showcase tall>
         <img
           className="home-shot home-shot-bare"
-          src="/brands/wox/wox-mockup.png"
-          alt="WOX POS terminal on a tablet"
+          src="/brands/wox/og.jpg"
+          alt="WOX: POS system and management software for restaurants, bars and cafés in Georgia"
         />
       </Showcase>
     ),
