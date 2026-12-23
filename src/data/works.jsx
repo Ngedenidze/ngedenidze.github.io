@@ -126,25 +126,25 @@ export const works = [
   },
 
   {
-    slug: 'vellin',
+    slug: 'tether',
     number: '02',
-    name: 'Vellin',
-    href: 'https://vellinapp.com',
-    role: 'CTO, Co-founder & Founding Engineer',
-    period: 'November 2025 — Present',
-    tech: '.NET 8 · PostgreSQL · React 19 · TypeScript · React Native · SignalR · Hangfire · OpenAI',
-    title: 'Enterprise back-of-house OS',
-    tag: 'web · mobile · ai',
+    name: 'Tether',
+    href: 'https://trytether.ge',
+    role: 'Architecture & Engineering',
+    period: 'August 2026 — Present',
+    tech: '.NET 8 · PostgreSQL · pgvector · Next.js · TypeScript · MCP · Node, Python & .NET SDKs',
+    title: 'Governed execution layer for AI',
+    tag: 'api · mcp · sdk · ai',
     description:
-      'Designed and built an AI-powered back-of-house operating system for restaurants — count sessions and par levels, idempotent cart-to-PO purchasing, a supplier-side vendor portal, GPT-4 Vision invoice extraction, and live COGS reporting.',
+      'Designed and built the layer that sits between AI and a business’s software — signed tool calls, writes that wait for a person, spend checked before the model runs, and answers returned as typed blocks.',
     lede:
-      "As CTO and founding engineer I build Vellin end-to-end — a .NET 8 + PostgreSQL backend and a React 19 + TypeScript app, joined by a generated API client, SignalR real-time, and Hangfire background jobs. 133 migrations and 133 integration tests in, and counting.",
+      'Tether lets an AI agent do real work in a business’s own software without giving it free rein. It reads through an endpoint the business controls, stops every change until a person confirms it, and reports what each turn cost.',
     homePanel: (
       <Showcase tall>
         <img
           className="home-shot home-shot-bare"
-          src="/brands/vellin/app-mockup.png"
-          alt="Vellin mobile app on a phone"
+          src="/brands/tether/og.jpg"
+          alt="Tether — AI can act. You stay in control."
         />
       </Showcase>
     ),
@@ -152,122 +152,94 @@ export const works = [
       {
         copy: (
           <>
-            <b>I started with the model everything else stands on.</b>
-            Organizations and locations first, then items, storages, count
-            sessions, and a stock-movement history that every later feature
-            reads from. The home screen is just the first thing to sit on top —
-            Total COGS, the last order, a Vellin AI insight — scoped to the
-            location you're standing in. Get the ledger wrong and nothing above
-            it can be trusted.
+            <b>I started with the question that changes the integration: do you
+            already have an AI?</b> If you do, Tether goes in front of your
+            agent's tools and you keep your model and your key. If you don't,
+            Tether brings the model and the agent. Both paths share the same
+            tenants, actions, and approvals, so moving from one to the other
+            isn't a rebuild.
           </>
         ),
         panel: (
-          <Showcase tall>
-            <img
-              className="case-shot case-shot-photo"
-              src="/brands/vellin/vellin-mobile.png"
-              alt="Vellin operator home dashboard — Total COGS, last order, and Vellin AI insight"
-            />
+          <Showcase>
+            <Win>
+              <Table>
+                <TableRow head><span>Path</span><span>Bring your AI</span><span>Use Tether AI</span></TableRow>
+                <TableRow><span>Model</span><span>yours</span><span>Tether's</span></TableRow>
+                <TableRow><span>Tools</span><span>yours</span><span>yours</span></TableRow>
+                <TableRow><span>Approvals</span><span>Tether</span><span>Tether</span></TableRow>
+              </Table>
+            </Win>
           </Showcase>
         ),
       },
       {
         copy: (
           <>
-            <b>Next I layered purchasing on the ledger.</b> Par levels — min,
-            reorder, target, preferred vendor — watch stock and suggest reorders
-            on a sweep job. A cart checks out into one purchase order per vendor
-            behind an idempotency key, a unique index in PostgreSQL, so a crashed
-            or retried request can't double-order. Orders dispatch over email,
-            WhatsApp, or SMS and move Draft → Sent → Accepted → In Delivery →
-            Delivered. I owned the checkout idempotency and the status state
-            machine.
+            <b>Then I made every write wait for a person.</b> Whether a tool can
+            change something is declared when it's registered, never guessed from
+            its name. During a turn, a write only becomes a pending action. The
+            business's endpoint is called after someone confirms, and a
+            compare-and-set claim means it runs once even if they press twice.
           </>
         ),
         panel: (
           <Showcase>
-            <div className="mock-deck">
-              <Mockup
-                device="browser"
-                img="/brands/vellin/parts/vellin-PO.png"
-                label="Purchase order detail"
-                alt="Vellin purchase order detail — fulfillment status, line items, and delivery window"
-              />
-            </div>
+            <Win>
+              <Table>
+                <TableRow head><span>Pending action</span><span>Refund order</span></TableRow>
+                <TableRow><span>Amount</span><span>₾48.00</span></TableRow>
+                <TableRow><span>Status</span><Pill bg="#fbeacb" color="#7a5210">waiting</Pill></TableRow>
+              </Table>
+              <MockBtn style={{ background: '#171717', color: '#fff', marginTop: 14 }}>Confirm refund</MockBtn>
+            </Win>
           </Showcase>
         ),
       },
       {
         copy: (
           <>
-            <b>Then I wired up invoice capture, once there were orders to
-            reconcile against.</b> Uploads land in S3; a Hangfire job turns PDFs
-            into images and parses them with a vision model against a JSON
-            schema, falling back to a looser pass when the strict one fails.
-            Nothing imports unreviewed — vendor, dates, terms, and every line
-            item stay editable until the operator confirms. I designed it so a
-            bad parse degrades to a quick correction, never a wrong import.
+            <b>I kept the data on the customer's side of the line.</b> Tether
+            never holds a database password. It sends one signed HTTPS request
+            to an endpoint the business owns, and the business runs its own
+            permission checks before answering. Which tenant a call belongs to
+            comes from the API key, not from anything the model writes.
           </>
         ),
         panel: (
           <Showcase>
-            <div className="mock-deck">
-              <Mockup
-                device="browser"
-                img="/brands/vellin/parts/vellin-invoice.png"
-                label="Review invoice"
-                alt="Vellin invoice review — matched vendor, parsed fields, and editable line items before import"
-              />
-            </div>
+            <Win>
+              <Table>
+                <TableRow head><span>Signed request</span><span>Checked by</span></TableRow>
+                <TableRow><span>Signature and time window</span><span>SDK</span></TableRow>
+                <TableRow><span>Permission</span><span>your code</span></TableRow>
+                <TableRow><span>Repeat of the same call</span><span>SDK</span></TableRow>
+              </Table>
+            </Win>
           </Showcase>
         ),
       },
       {
         copy: (
           <>
-            <b>From that same data, I made COGS a live query.</b> Invoices are
-            the preferred cost basis, receiving records fill the gaps, and
-            delivery timestamps are the last resort — computed per location with
-            period-over-period deltas, no nightly job to wait on. A
-            price-variance report flags where quoted and received prices drift
-            apart. Real-time was a database decision, not a UI one.
+            <b>Finally I put the bill in front of the model, not behind it.</b>
+            {' '}Quota and budget are checked before a model call, and every turn
+            adds a row to an append-only ledger. Answers come back as typed
+            blocks checked against a schema: a malformed one is repaired once,
+            then falls back to plain text, so the product showing it never has
+            to parse prose.
           </>
         ),
         panel: (
           <Showcase>
-            <div className="mock-deck">
-              <Mockup
-                device="browser"
-                img="/brands/vellin/parts/vellin-reports.png"
-                label="Reports"
-                alt="Vellin reports — price variance with total price impact, items tracked, and top invoice price changes"
-              />
-            </div>
-          </Showcase>
-        ),
-      },
-      {
-        copy: (
-          <>
-            <b>Finally I shipped the other side of the marketplace.</b> Suppliers
-            got their own portal — separate auth, a catalog with import batches
-            and price agreements, webhooks pushing order-state changes into their
-            systems, and "catalog gaps": the things restaurants searched for and
-            didn't find, surfaced back as suggestions. SignalR groups keep both
-            sides live, pushing updates to exactly the right org, location, or
-            vendor. I built and own both halves of this two-sided product.
-          </>
-        ),
-        panel: (
-          <Showcase>
-            <div className="mock-deck">
-              <Mockup
-                device="browser"
-                img="/brands/vellin/parts/vellin-supplier-portal.png"
-                label="Vendor portal"
-                alt="Vellin vendor portal — purchase orders with totals, delivery windows, and Gantt timeline"
-              />
-            </div>
+            <Win>
+              <Table>
+                <TableRow head><span>Turn</span><span>Result</span></TableRow>
+                <TableRow><span>Quota and budget</span><Pill bg="#dff1e8" color="#125f47">passed</Pill></TableRow>
+                <TableRow><span>Answer blocks</span><Pill bg="#dff1e8" color="#125f47">valid</Pill></TableRow>
+                <TableRow><span>Cost</span><span>recorded</span></TableRow>
+              </Table>
+            </Win>
           </Showcase>
         ),
       },

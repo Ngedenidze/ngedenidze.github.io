@@ -19,12 +19,12 @@ Select a preview to open its case study.
       <p><a href="https://ngedenidze.github.io/work/wox"><b>Case study</b></a> · <a href="https://wox.ge">Live site</a> · <a href="https://ngedenidze.github.io/brand-book/wox">Brand guide</a></p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://ngedenidze.github.io/work/vellin"><img src="public/brands/vellin/og.png" alt="Vellin mobile inventory app preview" width="100%"></a>
-      <h3>Vellin</h3>
-      <p><b>Enterprise back-of-house OS</b><br>CTO, Co-founder &amp; Founding Engineer<br>November 2025 — Present</p>
-      <p>AI-powered back-of-house operating system for restaurants: count sessions and par levels, cart-to-PO purchasing, a supplier-side vendor portal, GPT-4 Vision invoice extraction, and live COGS reporting.</p>
-      <p><sub>.NET 8 · PostgreSQL · React 19 · TypeScript · React Native · SignalR · Hangfire · OpenAI</sub></p>
-      <p><a href="https://ngedenidze.github.io/work/vellin"><b>Case study</b></a> · <a href="https://vellinapp.com">Live site</a> · <a href="https://ngedenidze.github.io/brand-book/vellin">Brand guide</a></p>
+      <a href="https://ngedenidze.github.io/work/tether"><img src="public/brands/tether/og.jpg" alt="Tether preview: AI can act. You stay in control." width="100%"></a>
+      <h3>Tether</h3>
+      <p><b>Governed execution layer for AI</b><br>Architecture &amp; Engineering<br>August 2026 — Present</p>
+      <p>The layer between AI and a business's software: signed tool calls, writes that wait for a person, spend checked before the model runs, and answers returned as typed blocks.</p>
+      <p><sub>.NET 8 · PostgreSQL · pgvector · Next.js · TypeScript · MCP · Node, Python &amp; .NET SDKs</sub></p>
+      <p><a href="https://ngedenidze.github.io/work/tether"><b>Case study</b></a> · <a href="https://trytether.ge">Live site</a> · <a href="https://ngedenidze.github.io/brand-book/tether">Brand guide</a></p>
     </td>
   </tr>
   <tr>
@@ -69,7 +69,7 @@ Select a preview to open its case study.
 
 Identity systems behind the products, from marks and color standards to UI components, voice, and usage rules.
 
-[WOX](https://ngedenidze.github.io/brand-book/wox) · [Vellin](https://ngedenidze.github.io/brand-book/vellin) · [Fixify](https://ngedenidze.github.io/brand-book/fixify) · [Synapse Studio](https://ngedenidze.github.io/brand-book/synapse) · [RentLab](https://ngedenidze.github.io/brand-book/rentlab) · [All brands](https://ngedenidze.github.io/brand-book)
+[WOX](https://ngedenidze.github.io/brand-book/wox) · [Tether](https://ngedenidze.github.io/brand-book/tether) · [Fixify](https://ngedenidze.github.io/brand-book/fixify) · [Synapse Studio](https://ngedenidze.github.io/brand-book/synapse) · [RentLab](https://ngedenidze.github.io/brand-book/rentlab) · [All brands](https://ngedenidze.github.io/brand-book)
 
 ## Development
 

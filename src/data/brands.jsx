@@ -111,75 +111,41 @@ export const brands = [
   },
 
   {
-    id: 'vellin',
+    id: 'tether',
     number: '02',
-    name: 'vellin',
-    logo: '/brands/vellin/logo.png',
+    name: 'tether',
+    logo: '/brands/tether/mark.svg',
     desc:
-      'inventory, purchasing, and cost intelligence for multi-location restaurants — calm, premium, low-noise; hierarchy from type and tone, not color.',
+      'the governed execution layer between AI and a product — warm paper, near-black ink, and one orange kept for links and the moment something runs.',
     board: (
       <Showcase tall>
         <div className="board" style={{ marginBottom: 14 }}>
-          <Tile cap={<><b>Primary lockup</b>An isometric cube mark beside the "Vellin" wordmark in Urbanist Thin, wide tracking. The approved horizontal lockup for most surfaces.</>}>
-            <div className="lockup" style={{ minHeight: 168 }}>
-              <img src="/brands/vellin/logo.png" alt="Vellin primary lockup" style={{ height: 52, maxWidth: '82%', objectFit: 'contain', display: 'block' }} />
-            </div>
-          </Tile>
-        </div>
-
-        <div className="board" style={{ marginBottom: 14 }}>
-          <Tile cap={<><b>Logo lockups</b>Four approved expressions — primary, reversed on charcoal, the cube mark alone, and the mark on a soft purple tint. Switch lockup, never redraw.</>}>
-            <div style={{ display: 'grid', gridTemplateColumns: 'repeat(2, 1fr)', gap: 10, minHeight: 270 }}>
-              <div style={{ display: 'grid', placeItems: 'center', background: '#FAF9F5', borderRadius: 10, padding: 20 }}>
-                <img src="/brands/vellin/logo.png" alt="Primary on warm surface" style={{ height: 34, maxWidth: '82%', objectFit: 'contain' }} />
-              </div>
-              <div style={{ display: 'grid', placeItems: 'center', background: '#2B2B2B', borderRadius: 10, padding: 20 }}>
-                <img src="/brands/vellin/logo-white.png" alt="Reversed on charcoal" style={{ height: 34, maxWidth: '82%', objectFit: 'contain' }} />
-              </div>
-              <div style={{ display: 'grid', placeItems: 'center', background: '#fff', borderRadius: 10, padding: 20, boxShadow: 'inset 0 0 0 1px rgba(20, 30, 50, 0.06)' }}>
-                <img src="/brands/vellin/mark.png" alt="Cube mark" style={{ height: 56, objectFit: 'contain' }} />
-              </div>
-              <div style={{ display: 'grid', placeItems: 'center', background: '#EDE9FE', borderRadius: 10, padding: 20 }}>
-                <img src="/brands/vellin/mark.png" alt="Cube mark on tint" style={{ height: 56, objectFit: 'contain' }} />
-              </div>
-            </div>
+          <Tile cap={<><b>The mark</b>One continuous stroke forms a T, crosses itself once, and stops at two free ends that never join: connected, still independent.</>}>
+            <LogoLock img="/brands/tether/mark.svg" bg="#F5F3ED" h={96} />
           </Tile>
         </div>
 
         <div className="board cols-2" style={{ marginBottom: 14 }}>
-          <Tile cap={<><b>Color</b>A warm off-white canvas, near-black ink, and a single purple accent — one accent per screen, no gradients. Hierarchy comes from type and tone.</>}>
-            <div className="swatches">
-              <Swatch bg="#5C49C8" color="#efe9ff" hex="#5C49C8" />
-              <Swatch bg="#2B2B2B" color="#cfd4da" hex="#2B2B2B" />
-              <Swatch bg="#FAF9F5" color="#8a877c" hex="#FAF9F5" />
-              <Swatch bg="#EDE9FE" color="#5C49C8" hex="#EDE9FE" />
-            </div>
+          <Tile cap={<><b>On ink</b>The light mark on near-black, used for the app icon.</>}>
+            <LogoLock img="/brands/tether/mark-light.svg" bg="#171717" h={64} />
           </Tile>
-          <Tile cap={<><b>Typography</b>Urbanist across the system — Thin and wide for the wordmark, regular for dense back-of-house data. Calm, premium, low-noise.</>}>
-            <div style={{ minHeight: 150, display: 'flex', flexDirection: 'column', justifyContent: 'center' }}>
-              <div className="type-row"><span style={{ fontSize: '1.5rem', fontWeight: 200, letterSpacing: '0.22em' }}>VELLIN</span><em>Wordmark · Urbanist Thin</em></div>
-              <div className="type-row"><span style={{ fontSize: '1.05rem', fontWeight: 600 }}>Cost you can see.</span><em>Headline · Urbanist 600</em></div>
-              <div className="type-row"><span style={{ fontSize: '0.92rem', fontWeight: 400, color: 'var(--ink-soft)' }}>Built to hold up under a live kitchen.</span><em>Body · Urbanist 400</em></div>
+          <Tile cap={<><b>Color</b>Warm paper and near-black ink. Orange marks links and execution, nothing else.</>}>
+            <div className="swatches">
+              <Swatch bg="#171717" color="#f3f0e9" hex="#171717" />
+              <Swatch bg="#F5F3ED" color="#45423d" hex="#F5F3ED" />
+              <Swatch bg="#EDEAE2" color="#45423d" hex="#EDEAE2" />
+              <Swatch bg="#E9784A" color="#171717" hex="#E9784A" />
             </div>
           </Tile>
         </div>
 
         <div className="board">
-          <Tile cap={<><b>Components</b>White cards on warm paper, one purple action per view, status pills for the kitchen — calm under the pressure of service.</>}>
-            <div style={{ minHeight: 150, display: 'flex', flexDirection: 'column', gap: 14, justifyContent: 'center' }}>
-              <div className="chiprow">
-                <Btn bg="#5C49C8" color="#fff">Send to vendor</Btn>
-                <Btn ghost>Edit count</Btn>
-                <Pill bg="#dff1e8" color="#157A5B">matched</Pill>
-                <Pill bg="#fbeacb" color="#9a6a14">review</Pill>
-              </div>
-              <div style={{ background: '#fff', borderRadius: 14, border: '1px solid rgba(140, 130, 110, 0.18)', boxShadow: '0 6px 18px rgba(23, 23, 23, 0.06)', padding: '14px 16px', display: 'flex', flexDirection: 'column', gap: 8 }}>
-                <span style={{ display: 'flex', alignItems: 'center', gap: 10 }}>
-                  <i style={{ width: 22, height: 2, borderRadius: 2, background: '#5C49C8', display: 'block' }} />
-                  <span style={{ fontSize: '0.78rem', fontWeight: 600, color: 'var(--ink)' }}>Total COGS</span>
-                </span>
-                <span style={{ fontSize: '0.78rem', color: 'var(--ink-soft)' }}>Live per location, one calm number per glance.</span>
-              </div>
+          <Tile cap={<><b>Components</b>A change is always shown as waiting until a person confirms it.</>}>
+            <div className="chiprow" style={{ minHeight: 90, alignItems: 'center' }}>
+              <Btn bg="#171717" color="#fff">Confirm</Btn>
+              <Btn ghost>Reject</Btn>
+              <Pill bg="#fbeacb" color="#7a5210">waiting</Pill>
+              <Pill bg="#dff1e8" color="#125f47">executed</Pill>
             </div>
           </Tile>
         </div>

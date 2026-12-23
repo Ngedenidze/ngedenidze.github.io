@@ -236,89 +236,85 @@ export const guides = [
     ],
   },
 
-  /* ----------------------------- VELLIN ----------------------------- */
+  /* ----------------------------- TETHER ----------------------------- */
   {
-    slug: 'vellin',
-    name: 'vellin',
-    title: 'Vellin identity guidelines',
-    tag: 'back-of-house OS · brand system',
-    tagline: 'inventory, purchasing, and cost intelligence for multi-location restaurants',
+    slug: 'tether',
+    name: 'tether',
+    title: 'Tether identity guidelines',
+    tag: 'governed AI execution · brand system',
+    tagline: 'AI can act. You stay in control.',
     intro:
-      'Calm, premium, low-noise UI where hierarchy comes from typography and tonal contrast — not heavy borders, shadows, or saturated color. It feels iOS-native and “soft UI” without skeuomorphism.',
-    foundationIntro: 'A warm off-white canvas, near-black ink, and a single purple accent — the core palette identity for a tool used under pressure.',
+      'A quiet, product-first identity for software that decides what AI is allowed to do. Warm paper, near-black ink, sentence-case type, and a single thread that runs from the logo through the artwork.',
+    foundationIntro: 'The brand has one idea: connected, but never out of control. Every rule below keeps that readable.',
     principles: [
-      { n: '01', title: 'Calm & premium', text: 'Hierarchy comes from type and tone, not borders, shadows, or saturated color.' },
-      { n: '02', title: 'One accent per screen', text: 'A single purple accent against warm neutral and near-black ink.' },
-      { n: '03', title: 'Soft UI, no skeuomorphism', text: 'Pillowy radii and tonal elevation — iOS-native, never glossy.' },
-      { n: '04', title: 'Numbers lead', text: 'Oversized display numerals with muted suffixes; counts and costs are first-class.' },
+      { n: '01', title: 'One thread', text: 'A single line runs through the mark and the artwork. It is the only decorative device.' },
+      { n: '02', title: 'Orange means it runs', text: 'Orange is kept for links and for the moment an action executes.' },
+      { n: '03', title: 'Show the product', text: 'Real requests, approvals, and ledgers do the explaining, not abstract AI imagery.' },
+      { n: '04', title: 'Say it plainly', text: 'Sentence case and short claims that the product can back up.' },
     ],
     logo: {
-      note: 'An isometric cube mark with the “Vellin” wordmark in Urbanist Thin, wide tracking. Lockups sit on the dark-gray #2B2B2B brand surface; purple primary, white on dark.',
-      primary: <LogoTile img="/brands/vellin/logo.png" bg="#FAF9F5" h={46} />,
+      note: 'One continuous stroke that forms a T, crosses itself once, and stops at two free ends that never join. The stroke gets heavier at small sizes so the crossing stays open.',
+      primary: <LogoTile img="/brands/tether/mark.svg" bg="#F5F3ED" h={84} />,
       variants: [
-        { label: 'App icon', body: <IconImg img="/brands/vellin/mark.png" bg="#2B2B2B" /> },
-        { label: 'On dark', body: <IconImg img="/brands/vellin/logo-white.png" bg="#2B2B2B" h={40} /> },
-        { label: 'On light', body: <IconImg img="/brands/vellin/logo.png" bg="#fff" h={40} /> },
+        { label: 'App icon', body: <IconImg img="/brands/tether/mark-light.svg" bg="#171717" h={56} /> },
+        { label: 'On paper', body: <IconImg img="/brands/tether/mark.svg" bg="#F5F3ED" h={56} /> },
+        { label: 'On white', body: <IconImg img="/brands/tether/mark.svg" bg="#fff" h={56} /> },
       ],
     },
-    appIcon: { img: '/brands/vellin/mark.png', bg: '#2B2B2B' },
+    appIcon: { img: '/brands/tether/mark-light.svg', bg: '#171717' },
     colorIntro:
-      'A warm off-white canvas, near-black ink, and a single purple accent. No gradients, no heavy shadows, one accent per screen.',
+      'Warm neutrals carry the page and near-black carries the words. Orange is the only accent.',
     colors: [
-      { name: 'Purple', hex: '#5C49C8', role: 'Primary accent' },
-      { name: 'Warm white', hex: '#FAF9F5', role: 'App background' },
-      { name: 'Dark gray', hex: '#2B2B2B', role: 'Ink / logo surface / CTA' },
-      { name: 'Strong ink', hex: '#111111', role: 'Headings' },
-      { name: 'Muted', hex: '#626A78', role: 'Secondary text' },
-      { name: 'Purple tint', hex: '#EDE9FE', role: 'Selected / badges' },
-      { name: 'Success', hex: '#16A34A', role: 'Success' },
-      { name: 'Error', hex: '#DC2626', role: 'Error' },
+      { name: 'Ink', hex: '#171717', role: 'Text / app icon / main button' },
+      { name: 'Paper', hex: '#F5F3ED', role: 'Page background' },
+      { name: 'Block', hex: '#EDEAE2', role: 'Cards and sections' },
+      { name: 'Window', hex: '#FBFAF7', role: 'Product windows' },
+      { name: 'Muted', hex: '#787570', role: 'Secondary text' },
+      { name: 'Line', hex: '#E0DCD2', role: 'Borders' },
+      { name: 'Orange', hex: '#E9784A', role: 'Execution' },
+      { name: 'Orange ink', hex: '#C2542B', role: 'Links' },
     ],
     type: {
-      intro: 'Urbanist (variable), one family. Weight and color set hierarchy, not many sizes. Thin/ExtraLight for the wordmark and hero; oversized numerals for KPIs.',
+      intro: 'Special Gothic for display, Geist Sans for reading, and Geist Mono for code and requests. Samples here use this site’s own typeface.',
       rows: [
-        { sample: 'Vellin', spec: 'Wordmark · Urbanist Thin, wide tracking', style: { fontSize: '1.6rem', fontWeight: 200, letterSpacing: '0.08em' } },
-        { sample: 'Aa', spec: 'Display · Urbanist 300', style: { fontSize: '1.6rem', fontWeight: 300 } },
-        { sample: 'Counts, purchasing, cost.', spec: 'Body · Regular 400', style: { fontSize: '1rem' } },
-        { sample: '128 /100', spec: 'KPI · oversized + muted suffix', style: { fontSize: '1.3rem', fontWeight: 600 } },
+        { sample: 'AI can act.', spec: 'Display · Special Gothic 400', style: { fontSize: '1.9rem', fontWeight: 400, letterSpacing: '-0.02em' } },
+        { sample: 'Every write waits for a person.', spec: 'Body · Geist Sans 400', style: { fontSize: '1rem' } },
+        { sample: 'mode: execute', spec: 'Code · Geist Mono', style: { fontSize: '0.95rem', fontFamily: 'ui-monospace, Menlo, monospace' } },
       ],
     },
     componentsIntro:
-      'Pillowy cards (16–24px radius), hairline borders, minimal shadows. A dark-gray #2B2B2B primary CTA (uppercase, wide tracking) with subtle tint hovers.',
+      'A near-black main button, a quiet second choice, and a status that always says whether something has run.',
     components: (
       <Showcase>
         <Win>
           <div style={{ display: 'flex', gap: 10, flexWrap: 'wrap', alignItems: 'center' }}>
-            <Btn bg="#2B2B2B" color="#fff">CREATE PO</Btn>
-            <Btn ghost>Edit count</Btn>
-            <Pill bg="#ECFDF5" color="#0F766E">approved</Pill>
-            <Pill bg="#FEF9C3" color="#8A5A00">pending</Pill>
-            <Pill bg="#EDE9FE" color="#5C49C8">offline</Pill>
+            <Btn bg="#171717" color="#fff">Confirm</Btn>
+            <Btn ghost>Reject</Btn>
+            <Pill bg="#fbeacb" color="#7a5210">waiting</Pill>
+            <Pill bg="#dff1e8" color="#125f47">executed</Pill>
           </div>
         </Win>
       </Showcase>
     ),
     showcase: {
-      intro: 'Vellin across the web admin and the chef’s mobile app. Real mockups are wired in; phone screens are placeholders to provide.',
+      intro: 'The thread in use: it passes through a gate, and the gate is where a person decides.',
       steps: [
-        { copy: 'Web admin and mobile, calm and legible.', devices: [{ device: 'browser', img: '/brands/vellin/mockup.png', label: 'Product' }] },
-        { copy: 'Social / brand card.', devices: [{ device: 'browser', img: '/brands/vellin/og.png', label: 'OG card' }] },
-        { copy: 'Chef mobile app — fast offline counts.', devices: [{ device: 'phone', label: 'Counts' }, { device: 'phone', label: 'Purchase orders' }] },
+        { copy: 'Social / brand card.', devices: [{ device: 'browser', img: '/brands/tether/og.jpg', label: 'Tether brand card' }] },
       ],
     },
     voice: {
-      core: <span style={{ color: 'var(--ink)' }}>Calm, premium, low-noise.</span>,
-      plain: 'Inventory, purchasing, and cost intelligence for multi-location restaurants.',
-      tone: ['Hierarchy from type and tone', 'One accent per screen', 'Never emojis — Lucide icons only'],
-      avoid: 'Gradients, heavy shadows, thick borders, saturated fills, multi-color progress bars, emoji.',
+      core: <span style={{ color: 'var(--ink)' }}>AI can act. You stay in control.</span>,
+      plain: 'The governed execution layer between AI and your product.',
+      tone: ['Plain and exact', 'Sentence case', 'Claims the product can show'],
+      avoid: 'AI hype, abstract robot imagery, promises without a mechanism behind them.',
     },
     donts: [
-      { ok: true, label: 'One accent per screen' },
-      { ok: true, label: 'Tonal elevation over shadows' },
-      { ok: true, label: 'Warm off-white, not pure white' },
-      { ok: false, label: 'Don’t use gradients or heavy shadows' },
-      { ok: false, label: 'Don’t use emojis' },
-      { ok: false, label: 'Don’t ship the placeholder logo.svg' },
+      { ok: true, label: 'Keep the two ends of the mark open' },
+      { ok: true, label: 'Use the heavier stroke at small sizes' },
+      { ok: true, label: 'Warm paper, not pure white, for pages' },
+      { ok: false, label: 'Don’t close or fill the mark' },
+      { ok: false, label: 'Don’t use orange as decoration' },
+      { ok: false, label: 'Don’t show a change as done before it is confirmed' },
     ],
   },
 
