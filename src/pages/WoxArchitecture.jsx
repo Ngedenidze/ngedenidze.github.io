@@ -61,41 +61,6 @@ function Bars({ rows, format }) {
   )
 }
 
-const FLOW = [
-  ['Question', 'Web, phone, or till'],
-  ['Limits', 'Role, plan, and AI budget'],
-  ['Model and tools', 'One shared loop. Server code runs every tool.'],
-]
-
-function Flow() {
-  return (
-    <div className="stage-card tile arch-flow">
-      <ol>
-        {FLOW.map(([t, d]) => (
-          <li key={t}><b>{t}</b><span>{d}</span></li>
-        ))}
-      </ol>
-      <div className="arch-ends">
-        <div>
-          <p>When it is a question</p>
-          <ol>
-            <li><b>Answer</b><span>From live sales and stock</span></li>
-            <li><b>Nightly grading</b><span>A separate job</span></li>
-          </ol>
-        </div>
-        <div>
-          <p>When it is a change</p>
-          <ol>
-            <li><b>Preview</b><span>Nothing saved</span></li>
-            <li><b>Person confirms</b><span>Or cancels</span></li>
-            <li><b>Runs once</b><span>After a second permission check</span></li>
-          </ol>
-        </div>
-      </div>
-    </div>
-  )
-}
-
 export default function WoxArchitecture() {
   useEffect(() => {
     document.title = `${TITLE} — Nika Gedenidze`
@@ -175,7 +140,20 @@ export default function WoxArchitecture() {
             cache. Details that change per question come after them. The same
             plan limits and AI budget apply on all three.
           </p>
-          <Showcase><Flow /></Showcase>
+          <figure className="showcase arch-graph">
+            <picture>
+              <source media="(max-width: 1100px)" srcSet="/brands/wox/ai-orchestration-tall.svg" width="362" height="2258" />
+              <img
+                src="/brands/wox/ai-orchestration.svg"
+                width="1202"
+                height="716"
+                alt="Wox AI orchestration. A request from the web, phone or till passes sign-in, a quick filter, the plan limit and the AI budget. The server gathers context, then the model asks for tools through a gate that checks role, venue and input. A question gets a checked answer, is saved, and is graded at night. A change is stored, previewed, confirmed or cancelled by a person, checked again, claimed once, applied and recorded."
+              />
+            </picture>
+            <figcaption>
+              <a href="/brands/wox/ai-orchestration.svg" target="_blank" rel="noreferrer">open the graph full size →</a>
+            </figcaption>
+          </figure>
         </section>
 
         <section className="case-step" id="boundaries">
