@@ -7,6 +7,7 @@ import RailNav from '../components/RailNav.jsx'
 import { Showcase } from '../components/Devices.jsx'
 
 const TITLE = 'Wox: Production POS & AI Architecture'
+const SITE_TITLE = 'Nika Gedenidze — Software Engineer'
 
 const FOOTPRINT = [
   ['8', 'venues'],
@@ -97,10 +98,9 @@ function Flow() {
 
 export default function WoxArchitecture() {
   useEffect(() => {
-    const previous = document.title
     document.title = `${TITLE} — Nika Gedenidze`
     return () => {
-      document.title = previous
+      document.title = SITE_TITLE
     }
   }, [])
 
