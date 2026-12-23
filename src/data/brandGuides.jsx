@@ -318,89 +318,84 @@ export const guides = [
     ],
   },
 
-  /* ----------------------------- FIXIFY ----------------------------- */
+  /* ----------------------------- SELLIT ----------------------------- */
   {
-    slug: 'fixify',
-    name: 'fixify',
-    title: 'Fixify identity guidelines',
-    tag: 'automotive marketplace · brand system',
-    tagline: 'find an auto mechanic easily — ratings, reviews, and booking, only on Fixify',
+    slug: 'sellit',
+    name: 'sellit',
+    title: 'Sellit identity guidelines',
+    tag: 'AI-native ecommerce · brand system',
+    tagline: 'Your site. Your online store.',
     intro:
-      'A premium, warm-editorial marketplace for Georgian drivers — verified mechanics, transparent quotes, and trust at the center. Blue is a sharp action accent against warm neutrals, not a generic tech-blue SaaS look.',
-    foundationIntro: 'Verification and trust are the core brand pillar. The whole system is built to feel dependable and transparent at a glance.',
+      'Monochrome commerce with one decisive orange. Big type and real shops carry the page, so the seller’s products are always the most colorful thing on it.',
+    foundationIntro: 'Sellit talks to people who run a shop, usually on a phone. Every rule keeps the seller’s job ahead of the technology.',
     principles: [
-      { n: '01', title: 'Trust at the center', text: '“Verified by Fixify”, transparent quotes, ratings and reviews — safety first.' },
-      { n: '02', title: 'Warm editorial', text: 'A cream canvas and serif display — deliberately not generic tech-blue SaaS.' },
-      { n: '03', title: 'Blue means action', text: 'Fixify blue is reserved for the one action; warm neutrals carry everything else.' },
-      { n: '04', title: 'Bilingual by default', text: 'Georgian-first copy with full English parity.' },
+      { n: '01', title: 'The seller’s job first', text: 'Say what it does for the shop before naming the feature behind it.' },
+      { n: '02', title: 'One orange', text: 'Orange marks the main action and one highlight per section.' },
+      { n: '03', title: 'Real shops', text: 'Products and storefronts do the showing, not decorative cards.' },
+      { n: '04', title: 'Georgian first', text: 'Copy is written for Georgian readers, with English kept in step.' },
     ],
     logo: {
-      note: 'A location-pin + wrench mark with the “Fixify” wordmark. The wordmark is set in Instrument Serif; the square pin mark doubles as the app icon.',
-      primary: <LogoTile img="/brands/fixify/logo.png" bg="#fff" h={48} />,
+      note: 'A looping S mark, called the Continuum, with the “sellit.ge” wordmark. A four-point orange spark sits at the center of the mark and dots the i.',
+      primary: <LogoTile img="/brands/sellit/logo-lockup.png" bg="#fff" h={60} />,
       variants: [
-        { label: 'App icon', body: <IconImg img="/brands/fixify/bitmap.png" bg="#fff" /> },
-        { label: 'On dark', body: <IconImg img="/brands/fixify/logo-white.webp" bg="#14110c" h={36} /> },
-        { label: 'On cream', body: <IconImg img="/brands/fixify/logo.png" bg="#f4eee3" h={40} /> },
+        { label: 'App icon', body: <IconImg img="/brands/sellit/logo-mark.png" bg="#fff" h={76} /> },
+        { label: 'Dark icon', body: <IconImg img="/brands/sellit/logo-mark-light.png" bg="#09090B" h={76} /> },
+        { label: 'On dark', body: <IconImg img="/brands/sellit/logo-lockup-light.png" bg="#09090B" h={40} /> },
       ],
     },
-    appIcon: { img: '/brands/fixify/bitmap.png', bg: '#fff' },
     colorIntro:
-      'A warm cream canvas, near-black warm ink, and a refined Fixify blue reserved for actions. A three-tier semantic system: blue = action, green = verified, orange = fast/soon, red = cancelled.',
+      'White surfaces, near-black for opening and closing sections, and gray for everything quiet. Orange is the only accent.',
     colors: [
-      { name: 'Fixify Blue', hex: '#1F7DF0', role: 'Action' },
-      { name: 'Cream', hex: '#FAF7F2', role: 'Background' },
-      { name: 'Warm Ink', hex: '#14110C', role: 'Text / dark UI' },
-      { name: 'Sand', hex: '#F4EEE3', role: 'Sunken surface' },
-      { name: 'Verified', hex: '#0F7A4C', role: 'Success / verified' },
-      { name: 'Warm', hex: '#FF8B3A', role: 'Fast / due-soon' },
-      { name: 'Danger', hex: '#C63030', role: 'Error / cancelled' },
-      { name: 'Muted', hex: '#867C6E', role: 'Captions' },
+      { name: 'Orange', hex: '#F97316', role: 'Main action / highlight' },
+      { name: 'Orange hover', hex: '#EA580C', role: 'Hover' },
+      { name: 'Near-black', hex: '#09090B', role: 'Hero and closing sections' },
+      { name: 'Ink', hex: '#18181B', role: 'Text' },
+      { name: 'Body gray', hex: '#52525B', role: 'Secondary text' },
+      { name: 'Border', hex: '#E4E4E7', role: 'Borders' },
+      { name: 'Muted', hex: '#FAFAFA', role: 'Quiet surfaces' },
+      { name: 'White', hex: '#FFFFFF', role: 'Content' },
     ],
     type: {
-      intro: 'Instrument Serif for display (italic for emphasis), Manrope for body and UI, and TBC Contractica for Georgian. Oversized serif numerals for scores and odometers.',
+      intro: 'Helvetica Neue for the interface, Fraunces for large editorial moments, and Noto Sans and Noto Serif Georgian for Georgian text.',
       rows: [
-        { sample: 'What’s actually wrong?', spec: 'Display · Instrument Serif', style: { fontFamily: 'Georgia, serif', fontSize: '1.35rem' } },
-        { sample: 'Aa', spec: 'Body / UI · Manrope', style: { fontSize: '1.5rem', fontWeight: 600 } },
-        { sample: '4.9', spec: 'Score · Instrument Serif 64px', style: { fontFamily: 'Georgia, serif', fontSize: '2rem' } },
-        { sample: 'რა ნამდვილად სჭირდება?', spec: 'Georgian · TBC Contractica', style: { fontSize: '1rem' } },
+        { sample: 'Your site. Your online store.', spec: 'Headline · Helvetica Neue Bold', style: { fontSize: '1.6rem', fontWeight: 700, fontFamily: '"Helvetica Neue", Helvetica, Arial, sans-serif', letterSpacing: '-0.02em' } },
+        { sample: 'New collection', spec: 'Editorial · Fraunces', style: { fontSize: '1.5rem', fontWeight: 600, fontFamily: 'Fraunces, Georgia, serif' } },
+        { sample: '₾149.00', spec: 'Price · Helvetica Neue Bold', style: { fontSize: '1.1rem', fontWeight: 700, fontFamily: '"Helvetica Neue", Helvetica, Arial, sans-serif' } },
       ],
     },
     componentsIntro:
-      '999px pills, 12–14px button radius, dashed internal dividers. A dark-ink “book now” CTA, a blue primary, and soft warm shadows.',
+      'Simple controls with moderate corners and thin borders. A status always says whether buyers can see something yet.',
     components: (
       <Showcase>
         <Win>
           <div style={{ display: 'flex', gap: 10, flexWrap: 'wrap', alignItems: 'center' }}>
-            <Btn bg="#14110C" color="#fff">Book now</Btn>
-            <Btn bg="#1F7DF0" color="#fff">Find mechanics</Btn>
-            <Pill bg="#e6f4ec" color="#0F7A4C">Verified</Pill>
-            <Pill bg="#fff1e3" color="#9a5212">Fast</Pill>
-            <span style={{ display: 'inline-flex', alignItems: 'center', gap: 6, fontSize: '0.78rem', color: '#0F7A4C' }}><span style={{ width: 7, height: 7, borderRadius: '50%', background: '#0F7A4C', display: 'inline-block' }} />4 open now</span>
+            <Btn bg="#F97316" color="#09090b">Create your store</Btn>
+            <Btn ghost>Explore designs</Btn>
+            <Pill bg="#fbeacb" color="#7a5210">draft</Pill>
+            <Pill bg="#dff1e8" color="#125f47">live</Pill>
           </div>
         </Win>
       </Showcase>
     ),
     showcase: {
-      intro: 'Fixify across the marketplace, mechanic detail, and partner onboarding. Real assets wired in; app screens are placeholders to provide.',
+      intro: 'The brand steps back and the shops step forward.',
       steps: [
-        { copy: 'Social / brand card.', devices: [{ device: 'browser', img: '/brands/fixify/og.png', label: 'OG card' }] },
-        { copy: 'The marketplace — browse mechanic listings and locate them on the map.', devices: [{ device: 'browser', img: '/brands/fixify/product-screenshot.png', label: 'Marketplace map view', alt: 'Fixify marketplace with mechanic listings beside a map of Georgia' }] },
-        { copy: 'Driver app — discover, book, manage your garage.', devices: [{ device: 'phone', label: 'Discover map' }, { device: 'phone', label: 'Mechanic detail' }] },
+        { copy: 'Social / brand card.', devices: [{ device: 'browser', img: '/brands/sellit/og.png', label: 'Sellit brand card' }] },
       ],
     },
     voice: {
-      core: (<><span style={{ color: 'var(--ink)' }}>What’s </span><span style={{ fontStyle: 'italic', color: '#1F7DF0' }}>actually</span><span style={{ color: 'var(--ink)' }}> wrong?</span></>),
-      plain: 'Find a trusted mechanic, see a written quote, and book — only on Fixify.',
-      tone: ['Trust-forward (“Verified by Fixify”)', 'Conversational and diagnostic', 'Georgian-first, English parity'],
-      avoid: 'Generic tech-blue SaaS framing, hype, hidden-fee language.',
+      core: <span style={{ color: 'var(--ink)' }}>Direct, practical, confident.</span>,
+      plain: 'Build your online store, take payments, and manage orders from one dashboard.',
+      tone: ['Name the seller’s task', 'Only claims the product supports', 'Georgian first'],
+      avoid: 'Generic SaaS promises, invented numbers, technical words in place of a seller’s task.',
     },
     donts: [
-      { ok: true, label: 'Blue for action only' },
-      { ok: true, label: 'Warm cream, not white' },
-      { ok: true, label: 'Serif display + sans body' },
-      { ok: false, label: 'Don’t use the stale #2563EB blue' },
-      { ok: false, label: 'Don’t lose Georgian parity' },
-      { ok: false, label: 'Don’t crowd the mark' },
+      { ok: true, label: 'Keep the spark orange' },
+      { ok: true, label: 'One orange action per section' },
+      { ok: true, label: 'Use the light logo on near-black' },
+      { ok: false, label: 'Don’t add a second accent color' },
+      { ok: false, label: 'Don’t use gradient text' },
+      { ok: false, label: 'Don’t use emojis as icons' },
     ],
   },
 

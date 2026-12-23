@@ -626,7 +626,6 @@ html {
 
 .case-shot-phone { max-width: 220px; }
 .case-shot-tablet { max-width: 380px; }
-.case-shot-fixify-mobile { max-width: 560px; width: 100%; }
 
 /* Opaque hero photo (e.g. studio render with a baked-in dark canvas) —
    sits on the showcase as a rounded card with soft shadow */

@@ -247,25 +247,25 @@ export const works = [
   },
 
   {
-    slug: 'fixify',
+    slug: 'sellit',
     number: '03',
-    name: 'Fixify',
-    href: 'https://fixify.ge',
-    role: 'Co-founder & Founding Engineer',
-    period: 'July 2025 to November 2025',
-    tech: 'GraphQL · Prisma · TypeScript · PostgreSQL',
-    title: 'Automotive marketplace',
-    tag: 'web · mobile · marketplace',
+    name: 'Sellit',
+    href: 'https://sellit.ge',
+    role: 'Co-founder · Product Engineering & Design',
+    period: 'June 2026 — Present',
+    tech: 'Next.js · React 19 · TypeScript · .NET 8 · PostgreSQL · MCP',
+    title: 'AI-native ecommerce website builder',
+    tag: 'web · mobile · commerce · ai',
     description:
-      'Co-founded and engineered Fixify as Georgia\'s automotive marketplace, defining the driver request flow, mechanic discovery map, verification model, matching logic, and GraphQL/Prisma foundation behind 5,000+ monthly service requests.',
+      'An AI-native website and online store builder for Georgia. A seller can build the shop by chat, let an AI seller answer buyers on Instagram and Messenger, and run it all from ChatGPT or Claude. I work on the templates, the dashboard, and the store features.',
     lede:
-      'As founding engineer, I turned Fixify into a working mechanic marketplace for Georgia. I defined the driver flow, built the discovery and matching systems, and helped grow the partner network to 150+ verified mechanics handling 5,000+ monthly service requests.',
+      'Sellit gives a Georgian shop its own website, payments, delivery, and an AI that does real work: it helps build the site, answers buyers, and prepares products for review. I co-founded it and work with a small team across the storefront templates, the seller dashboard, and the commerce features behind them.',
     homePanel: (
       <Showcase tall>
         <img
           className="home-shot home-shot-bare"
-          src="/brands/fixify/app-screenshot.png"
-          alt="Fixify mobile app on two phones"
+          src="/brands/sellit/og.png"
+          alt="Sellit — your site, your online store, with three storefront designs on phones"
         />
       </Showcase>
     ),
@@ -273,45 +273,89 @@ export const works = [
       {
         copy: (
           <>
-            <b>I started with discovery and request intent.</b> Drivers needed
-            to move from a map of nearby mechanics to a service request without
-            feeling like they were filling out a form. I shaped the mobile flow
-            around search, filters, shop cards, and a short path from problem
-            to match.
+            <b>A builder is only as good as its first page.</b> I redesigned a
+            set of the storefront templates, including Atelier, Noir, Ritual,
+            and Circuit, added new ones like Press and Vector, and gave each its
+            own scoped theme. A jewelry shop and a sneaker shop can now start
+            from the same engine without looking related.
           </>
         ),
         panel: (
           <Showcase tall>
-            <div className="mock-deck">
-              <img
-                className="case-shot case-shot-fixify-mobile"
-                src="/brands/fixify/mobile-product-screenshot.png"
-                alt="Fixify mobile marketplace map and mechanic listings"
-              />
-            </div>
+            <img
+              className="case-shot"
+              src="/brands/sellit/phones.png"
+              alt="Three Sellit storefront designs on phones: flowers, clothing, and Georgian food"
+            />
           </Showcase>
         ),
       },
       {
         copy: (
           <>
-            <b>Then I built the trust and matching layer.</b> The marketplace
-            only works if the supply side is credible, so I modeled verified
-            mechanics, ratings, shop profiles, distance, categories, and routing
-            logic on top of a GraphQL and Prisma stack. That foundation
-            supported 150+ partners and 5,000+ monthly requests.
+            <b>Then the AI needed good parts to build with.</b> I made editorial
+            covers, split sections, and an image corridor that the AI builder
+            can place and fill. It works on a draft made of real sections, so
+            whatever it builds, the seller can still open and edit by hand.
           </>
         ),
         panel: (
           <Showcase>
-            <div className="mock-deck">
-              <Mockup
-                device="browser"
-                img="/brands/fixify/web-product-screenshot.png"
-                label="Marketplace map view"
-                alt="Fixify web marketplace with mechanic listings and map"
-              />
-            </div>
+            <Win>
+              <Table>
+                <TableRow head><span>Seller asks</span><span>Status</span></TableRow>
+                <TableRow><span>Add this cardigan for ₾189</span><Pill bg="#fbeacb" color="#7a5210">draft</Pill></TableRow>
+                <TableRow><span>Make the cover calmer</span><Pill bg="#fbeacb" color="#7a5210">draft</Pill></TableRow>
+                <TableRow><span>Seller reviews and publishes</span><Pill bg="#dff1e8" color="#125f47">live</Pill></TableRow>
+              </Table>
+            </Win>
+          </Showcase>
+        ),
+      },
+      {
+        copy: (
+          <>
+            <b>Not every shop sells boxes, so I taught it to sell more.</b> I
+            built bookings with staff and weekly hours, events with ticket
+            types, downloads that expire, pre-orders, and gift cards with codes
+            and balances, then routed all of them through the same checkout,
+            payments, and orders where a sale is involved.
+          </>
+        ),
+        panel: (
+          <Showcase>
+            <Win>
+              <Table>
+                <TableRow head><span>What it sells</span><span>What the buyer gets</span></TableRow>
+                <TableRow><span>Service</span><span>a free time slot</span></TableRow>
+                <TableRow><span>Event</span><span>a ticket</span></TableRow>
+                <TableRow><span>Digital product</span><span>an expiring download</span></TableRow>
+                <TableRow><span>Gift card</span><span>a code with a balance</span></TableRow>
+              </Table>
+            </Win>
+          </Showcase>
+        ),
+      },
+      {
+        copy: (
+          <>
+            <b>AI is the way in, not a button on the side.</b> An AI seller
+            answers buyers on Instagram and Messenger from the shop's own
+            products and stock. Sellit also runs an MCP server, so an owner can
+            manage the shop from ChatGPT or Claude. New products and design
+            changes wait for the seller's review before they go live.
+          </>
+        ),
+        panel: (
+          <Showcase>
+            <Win>
+              <Table>
+                <TableRow head><span>Where</span><span>What the AI does</span></TableRow>
+                <TableRow><span>Instagram, Messenger</span><span>answers and takes orders</span></TableRow>
+                <TableRow><span>ChatGPT, Claude</span><span>runs the shop by chat</span></TableRow>
+                <TableRow><span>Going live</span><span>the seller decides</span></TableRow>
+              </Table>
+            </Win>
           </Showcase>
         ),
       },
