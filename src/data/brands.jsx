@@ -154,74 +154,41 @@ export const brands = [
   },
 
   {
-    id: 'fixify',
-    logo: '/brands/fixify/logo-long.png',
+    id: 'sellit',
+    logo: '/brands/sellit/logo-lockup.png',
     number: '03',
-    name: 'fixify',
+    name: 'sellit',
     desc:
-      'an automotive marketplace connecting drivers with verified mechanics in Georgia — warm-editorial, with trust at the center and blue reserved for action.',
+      'an AI-native ecommerce website builder for Georgia — monochrome and direct, with one decisive orange for the action that matters.',
     board: (
       <Showcase tall>
         <div className="board" style={{ marginBottom: 14 }}>
-          <Tile cap={<><b>Primary lockup</b>A location-pin + wrench mark beside the "Fixify" wordmark set in Instrument Serif. The approved lockup for most surfaces.</>}>
-            <div className="lockup" style={{ minHeight: 168 }}>
-              <img src="/brands/fixify/logo-long.png" alt="Fixify primary lockup" style={{ height: 64, maxWidth: '82%', objectFit: 'contain', display: 'block' }} />
-            </div>
-          </Tile>
-        </div>
-
-        <div className="board" style={{ marginBottom: 14 }}>
-          <Tile cap={<><b>Logo lockups</b>Four approved expressions — primary, reversed on near-black, the pin mark alone, and the lockup on warm cream. Keep the mark; switch lockup, never redraw.</>}>
-            <div style={{ display: 'grid', gridTemplateColumns: 'repeat(2, 1fr)', gap: 10, minHeight: 270 }}>
-              <div style={{ display: 'grid', placeItems: 'center', background: '#fff', borderRadius: 10, padding: 20, boxShadow: 'inset 0 0 0 1px rgba(20, 30, 50, 0.06)' }}>
-                <img src="/brands/fixify/logo-long.png" alt="Primary on white" style={{ height: 34, maxWidth: '82%', objectFit: 'contain' }} />
-              </div>
-              <div style={{ display: 'grid', placeItems: 'center', background: '#14110C', borderRadius: 10, padding: 20 }}>
-                <img src="/brands/fixify/logo-white.webp" alt="Reversed on near-black" style={{ height: 30, maxWidth: '82%', objectFit: 'contain' }} />
-              </div>
-              <div style={{ display: 'grid', placeItems: 'center', background: '#FAF7F2', borderRadius: 10, padding: 20 }}>
-                <img src="/brands/fixify/bitmap.png" alt="Pin mark" style={{ height: 56, objectFit: 'contain' }} />
-              </div>
-              <div style={{ display: 'grid', placeItems: 'center', background: '#FAF7F2', borderRadius: 10, padding: 20 }}>
-                <img src="/brands/fixify/logo.png" alt="Lockup on cream" style={{ height: 38, maxWidth: '82%', objectFit: 'contain' }} />
-              </div>
-            </div>
+          <Tile cap={<><b>Primary lockup</b>A looping S mark beside the “sellit.ge” wordmark. The orange spark sits inside the mark and dots the i.</>}>
+            <LogoLock img="/brands/sellit/logo-lockup.png" h={64} />
           </Tile>
         </div>
 
         <div className="board cols-2" style={{ marginBottom: 14 }}>
-          <Tile cap={<><b>Color</b>Warm cream canvas, warm near-black ink, refined Fixify blue reserved for action, and a verified green that only ever means trust.</>}>
-            <div className="swatches">
-              <Swatch bg="#1F7DF0" color="#e8f0ff" hex="#1F7DF0" />
-              <Swatch bg="#14110C" color="#cfc7ba" hex="#14110C" />
-              <Swatch bg="#FAF7F2" color="#867c6e" hex="#FAF7F2" />
-              <Swatch bg="#0F7A4C" color="#e6f4ec" hex="#0F7A4C" />
-            </div>
+          <Tile cap={<><b>On dark</b>The light form for near-black grounds. The spark stays orange.</>}>
+            <LogoLock img="/brands/sellit/logo-lockup-light.png" bg="#09090B" h={48} />
           </Tile>
-          <Tile cap={<><b>Typography</b>Instrument Serif for the editorial wordmark and headlines, a clean sans for UI and dense listings. Warmth up top, clarity in the product.</>}>
-            <div style={{ minHeight: 150, display: 'flex', flexDirection: 'column', justifyContent: 'center' }}>
-              <div className="type-row"><span style={{ fontSize: '1.6rem', fontFamily: 'Georgia, "Times New Roman", serif' }}>Fixify</span><em>Wordmark · Instrument Serif</em></div>
-              <div className="type-row"><span style={{ fontSize: '1.05rem', fontFamily: 'Georgia, serif' }}>What's actually wrong?</span><em>Headline · serif</em></div>
-              <div className="type-row"><span style={{ fontSize: '0.92rem', fontWeight: 400, color: 'var(--ink-soft)' }}>Verified mechanics, clear quotes.</span><em>Body · sans</em></div>
+          <Tile cap={<><b>Color</b>White, near-black, and quiet grays. Orange is the only color, used sparingly.</>}>
+            <div className="swatches">
+              <Swatch bg="#09090B" color="#e4e4e7" hex="#09090B" />
+              <Swatch bg="#F97316" color="#09090b" hex="#F97316" />
+              <Swatch bg="#E4E4E7" color="#3f3f46" hex="#E4E4E7" />
+              <Swatch bg="#FAFAFA" color="#52525b" hex="#FAFAFA" />
             </div>
           </Tile>
         </div>
 
         <div className="board">
-          <Tile cap={<><b>Components</b>Blue is the one action, green is the trust signal, everything else stays warm and neutral — no decorative color anywhere.</>}>
-            <div style={{ minHeight: 150, display: 'flex', flexDirection: 'column', gap: 14, justifyContent: 'center' }}>
-              <div className="chiprow">
-                <Btn bg="#1F7DF0" color="#fff">Find mechanics</Btn>
-                <Btn ghost>See quote</Btn>
-                <Pill bg="#e6f4ec" color="#0F7A4C">Verified</Pill>
-              </div>
-              <div style={{ background: '#fff', borderRadius: 14, border: '1px solid rgba(20, 17, 12, 0.1)', boxShadow: '0 6px 18px rgba(20, 17, 12, 0.06)', padding: '14px 16px', display: 'flex', alignItems: 'center', gap: 12 }}>
-                <i style={{ width: 34, height: 34, borderRadius: '50%', background: '#FAF7F2', boxShadow: 'inset 0 0 0 1px rgba(20,17,12,0.08)', flex: 'none', display: 'block' }} />
-                <span style={{ display: 'flex', flexDirection: 'column', gap: 4 }}>
-                  <span style={{ fontSize: '0.82rem', fontWeight: 600, color: 'var(--ink)' }}>Mechanic · 4.9 ★</span>
-                  <span style={{ fontSize: '0.74rem', color: 'var(--ink-soft)' }}>Transparent rating, written quote, clear price.</span>
-                </span>
-              </div>
+          <Tile cap={<><b>Components</b>One orange action per section. Anything the AI prepares is labeled a draft until the seller publishes it.</>}>
+            <div className="chiprow" style={{ minHeight: 90, alignItems: 'center' }}>
+              <Btn bg="#F97316" color="#09090b">Create your store</Btn>
+              <Btn ghost>Explore designs</Btn>
+              <Pill bg="#fbeacb" color="#7a5210">draft</Pill>
+              <Pill bg="#dff1e8" color="#125f47">live</Pill>
             </div>
           </Tile>
         </div>

@@ -52,7 +52,7 @@
 
     <rect x="744" y="394" width="294" height="116" rx="6" fill="#dfe9f6"/>
     <text x="774" y="434" fill="#64748b" font-size="16" font-family="'SF Mono', Menlo, monospace">03</text>
-    <text x="774" y="472" fill="#334155" font-size="34" font-weight="650">Fixify</text>
-    <text x="908" y="473" fill="#64748b" font-size="15">marketplace</text>
+    <text x="774" y="472" fill="#334155" font-size="34" font-weight="650">Sellit</text>
+    <text x="908" y="473" fill="#64748b" font-size="15">AI store builder</text>
   </g>
 </svg>
