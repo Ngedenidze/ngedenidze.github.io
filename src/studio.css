@@ -1075,14 +1075,22 @@ html {
 .arch-bar.is-after i { background: var(--signal); }
 
 .arch-graph { margin: 0 0 24px; padding: 32px 20px; }
-.arch-graph div { overflow-x: auto; }
-.arch-graph div:focus-visible { outline: 2px solid var(--ink); outline-offset: 6px; }
-.arch-graph img { display: block; width: 100%; min-width: 1040px; height: auto; }
+.arch-graph img { display: block; width: 100%; max-width: 480px; height: auto; margin-inline: auto; }
 .arch-graph figcaption { margin-top: 18px; font-size: 0.85rem; }
 .arch-graph figcaption a { color: var(--signal-ink); }
-@media (min-width: 1200px) {
+@media (min-width: 1101px) {
    .arch-graph { margin-inline: -44px; }
+   .arch-graph img { max-width: none; }
 }
+@media (max-width: 600px) {
+   .arch-graph { margin-inline: -12px; padding: 24px 12px; }
+}
+.studio:has(.arch-graph) .rail-name {
+   padding: 2px 8px;
+   border-radius: 4px;
+   background: var(--column);
+}
+.studio:has(.arch-graph) .rail-link.is-active:not(:hover) .rail-name { opacity: 0; }
 
 .arch-feature .arch-facts { margin-bottom: 0; }
 .arch-feature h3 { margin: 0 0 10px; font-size: 1.25rem; font-weight: 600; letter-spacing: -0.01em; color: var(--ink); }
