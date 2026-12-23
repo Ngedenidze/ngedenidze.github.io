@@ -4,6 +4,7 @@ import Home from './pages/Home.jsx'
 import BrandBook from './pages/BrandBook.jsx'
 import BrandGuide from './pages/BrandGuide.jsx'
 import CaseStudy from './pages/CaseStudy.jsx'
+import WoxArchitecture from './pages/WoxArchitecture.jsx'
 import { works } from './data/works.jsx'
 
 /**
@@ -36,6 +37,7 @@ export default function App() {
         <Route path="/" element={<Home />} />
         <Route path="/brand-book" element={<BrandBook />} />
         <Route path="/brand-book/:slug" element={<BrandGuide />} />
+        <Route path="/work/wox-architecture" element={<WoxArchitecture />} />
         <Route path="/work/:slug" element={<CaseStudy />} />
         {/* Legacy static paths → clean routes */}
         <Route path="/brand-book/index.html" element={<Navigate to="/brand-book" replace />} />

@@ -1041,3 +1041,84 @@ html {
 
 .mock-dots { display: flex; gap: 8px; justify-content: center; margin-top: 18px; }
 .mock-dots i { width: 26px; height: 26px; border-radius: 7px; background: var(--showcase-deep); display: inline-block; }
+
+/* ----------------------------------------
+   ARCHITECTURE — wox production page
+   ---------------------------------------- */
+
+.arch-gap { margin-top: 36px; }
+
+.arch-facts {
+   display: grid;
+   grid-template-columns: repeat(3, minmax(0, 1fr));
+   gap: 20px;
+   margin: 0;
+}
+.arch-facts div { display: flex; flex-direction: column-reverse; justify-content: flex-end; }
+.arch-facts dt { font-size: 0.85rem; color: var(--ink-soft); }
+.arch-facts dd { margin: 0; font-size: clamp(1.5rem, 5vw, 2.4rem); font-weight: 600; letter-spacing: -0.02em; color: var(--ink); }
+
+.arch-bars { display: grid; gap: 22px; }
+.arch-row b { display: block; margin-bottom: 8px; font-size: 0.92rem; font-weight: 500; color: var(--ink); }
+.arch-bar {
+   display: grid;
+   grid-template-columns: 52px minmax(0, 1fr) 76px;
+   gap: 10px;
+   align-items: center;
+   font-size: 0.82rem;
+   color: var(--ink-soft);
+   margin-top: 5px;
+}
+.arch-bar i { display: block; height: 14px; border-radius: 2px; background: hsl(220, 12%, 80%); }
+.arch-bar em { font-style: normal; font-variant-numeric: tabular-nums; text-align: right; }
+.arch-bar.is-after { color: var(--ink); font-weight: 500; }
+.arch-bar.is-after i { background: var(--signal); }
+
+.arch-flow ol { list-style: none; margin: 0; padding: 0; }
+.arch-flow li {
+   position: relative;
+   padding: 0 0 20px 26px;
+   font-size: 0.88rem;
+   color: var(--ink-soft);
+}
+.arch-flow li::before {
+   content: '';
+   position: absolute;
+   left: 0;
+   top: 6px;
+   width: 10px;
+   height: 10px;
+   border-radius: 50%;
+   background: var(--ink);
+}
+.arch-flow li::after {
+   content: '';
+   position: absolute;
+   left: 4px;
+   top: 16px;
+   bottom: -6px;
+   width: 2px;
+   background: hsl(220, 12%, 80%);
+}
+.arch-ends li:last-child { padding-bottom: 0; }
+.arch-ends li:last-child::after { display: none; }
+.arch-flow b { display: block; font-weight: 500; color: var(--ink); }
+.arch-flow > ol > li:last-child::after { bottom: 0; }
+.arch-ends {
+   display: grid;
+   grid-template-columns: repeat(2, minmax(0, 1fr));
+   gap: 28px;
+   border-top: 2px solid hsl(220, 12%, 80%);
+   padding-top: 18px;
+}
+.arch-ends p { margin: 0 0 14px; font-size: 0.82rem; font-weight: 500; color: var(--signal-ink); }
+
+.arch-feature .arch-facts { margin-bottom: 0; }
+.arch-feature h3 { margin: 0 0 10px; font-size: 1.25rem; font-weight: 600; letter-spacing: -0.01em; color: var(--ink); }
+.arch-feature h3 a { color: inherit; text-decoration: none; }
+.arch-feature h3 a:hover { color: var(--signal-ink); }
+
+@media (max-width: 600px) {
+   .arch-ends { grid-template-columns: minmax(0, 1fr); }
+   .arch-facts { gap: 12px; }
+}
