@@ -85,8 +85,8 @@ export const MockBtn = ({ children, style }) => (
 export const TableRow = ({ head, children }) => (
   <div className={`mock-tr${head ? ' head' : ''}`}>{children}</div>
 )
-export const Table = ({ children, style }) => (
-  <div className="mock-table" style={style}>
+export const Table = ({ text, children, style }) => (
+  <div className={`mock-table${text ? ' is-text' : ''}`} style={style}>
     {children}
   </div>
 )

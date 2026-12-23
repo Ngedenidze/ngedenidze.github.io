@@ -3,6 +3,7 @@ import {
   Line, Pill, MockBtn, Table, TableRow,
 } from '../components/Devices.jsx'
 import { Mockup } from '../components/brandkit.jsx'
+import { AiChats, AppScreens, DesignWall, Storefront } from '../components/SellitVisuals.jsx'
 
 /**
  * Every work entry — drives both the landing list and the /work/:slug pages.
@@ -163,7 +164,7 @@ export const works = [
         panel: (
           <Showcase>
             <Win>
-              <Table>
+              <Table text>
                 <TableRow head><span>Path</span><span>Bring your AI</span><span>Use Tether AI</span></TableRow>
                 <TableRow><span>Model</span><span>yours</span><span>Tether's</span></TableRow>
                 <TableRow><span>Tools</span><span>yours</span><span>yours</span></TableRow>
@@ -186,7 +187,7 @@ export const works = [
         panel: (
           <Showcase>
             <Win>
-              <Table>
+              <Table text>
                 <TableRow head><span>Pending action</span><span>Refund order</span></TableRow>
                 <TableRow><span>Amount</span><span>₾48.00</span></TableRow>
                 <TableRow><span>Status</span><Pill bg="#fbeacb" color="#7a5210">waiting</Pill></TableRow>
@@ -209,7 +210,7 @@ export const works = [
         panel: (
           <Showcase>
             <Win>
-              <Table>
+              <Table text>
                 <TableRow head><span>Signed request</span><span>Checked by</span></TableRow>
                 <TableRow><span>Signature and time window</span><span>SDK</span></TableRow>
                 <TableRow><span>Permission</span><span>your code</span></TableRow>
@@ -233,7 +234,7 @@ export const works = [
         panel: (
           <Showcase>
             <Win>
-              <Table>
+              <Table text>
                 <TableRow head><span>Turn</span><span>Result</span></TableRow>
                 <TableRow><span>Quota and budget</span><Pill bg="#dff1e8" color="#125f47">passed</Pill></TableRow>
                 <TableRow><span>Answer blocks</span><Pill bg="#dff1e8" color="#125f47">valid</Pill></TableRow>
@@ -281,12 +282,8 @@ export const works = [
           </>
         ),
         panel: (
-          <Showcase tall>
-            <img
-              className="case-shot"
-              src="/brands/sellit/phones.png"
-              alt="Three Sellit storefront designs on phones: flowers, clothing, and Georgian food"
-            />
+          <Showcase>
+            <DesignWall />
           </Showcase>
         ),
       },
@@ -301,14 +298,7 @@ export const works = [
         ),
         panel: (
           <Showcase>
-            <Win>
-              <Table>
-                <TableRow head><span>Seller asks</span><span>Status</span></TableRow>
-                <TableRow><span>Add this cardigan for ₾189</span><Pill bg="#fbeacb" color="#7a5210">draft</Pill></TableRow>
-                <TableRow><span>Make the cover calmer</span><Pill bg="#fbeacb" color="#7a5210">draft</Pill></TableRow>
-                <TableRow><span>Seller reviews and publishes</span><Pill bg="#dff1e8" color="#125f47">live</Pill></TableRow>
-              </Table>
-            </Win>
+            <Storefront />
           </Showcase>
         ),
       },
@@ -324,15 +314,7 @@ export const works = [
         ),
         panel: (
           <Showcase>
-            <Win>
-              <Table>
-                <TableRow head><span>What it sells</span><span>What the buyer gets</span></TableRow>
-                <TableRow><span>Service</span><span>a free time slot</span></TableRow>
-                <TableRow><span>Event</span><span>a ticket</span></TableRow>
-                <TableRow><span>Digital product</span><span>an expiring download</span></TableRow>
-                <TableRow><span>Gift card</span><span>a code with a balance</span></TableRow>
-              </Table>
-            </Win>
+            <AppScreens />
           </Showcase>
         ),
       },
@@ -348,14 +330,7 @@ export const works = [
         ),
         panel: (
           <Showcase>
-            <Win>
-              <Table>
-                <TableRow head><span>Where</span><span>What the AI does</span></TableRow>
-                <TableRow><span>Instagram, Messenger</span><span>answers and takes orders</span></TableRow>
-                <TableRow><span>ChatGPT, Claude</span><span>runs the shop by chat</span></TableRow>
-                <TableRow><span>Going live</span><span>the seller decides</span></TableRow>
-              </Table>
-            </Win>
+            <AiChats />
           </Showcase>
         ),
       },
