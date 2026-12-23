@@ -1077,7 +1077,9 @@ html {
 .arch-graph { margin: 0 0 24px; padding: 32px 20px; }
 .arch-graph div { overflow-x: auto; }
 .arch-graph div:focus-visible { outline: 2px solid var(--ink); outline-offset: 6px; }
-.arch-graph img { display: block; width: 100%; min-width: 960px; height: auto; }
+.arch-graph img { display: block; width: 100%; min-width: 1040px; height: auto; }
+.arch-graph figcaption { margin-top: 18px; font-size: 0.85rem; }
+.arch-graph figcaption a { color: var(--signal-ink); }
 @media (min-width: 1200px) {
    .arch-graph { margin-inline: -44px; }
 }

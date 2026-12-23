@@ -145,10 +145,13 @@ export default function WoxArchitecture() {
               <img
                 src="/brands/wox/ai-orchestration.svg"
                 width="1202"
-                height="372"
-                alt="A question from the web, phone or till passes the sign-in, plan and budget checks. The server adds context, then the model asks for tools through a gate that checks role, venue and input. A question ends in an answer, graded at night. A change becomes a preview, waits for a person to confirm, is checked again and runs once."
+                height="716"
+                alt="Wox AI orchestration, left to right. A request from the web, phone or till passes sign-in, a quick filter, the plan limit and the AI budget. The server gathers context, then the model asks for tools through a gate that checks role, venue and input. A question gets a checked answer, is saved, and is graded at night. A change is stored, previewed, confirmed or cancelled by a person, checked again, claimed once, applied and recorded."
               />
             </div>
+            <figcaption>
+              <a href="/brands/wox/ai-orchestration.svg" target="_blank" rel="noreferrer">open the graph full size →</a>
+            </figcaption>
           </figure>
         </section>
 
