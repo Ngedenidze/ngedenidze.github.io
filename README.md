@@ -31,7 +31,7 @@ Select a preview to open its case study.
     <td width="50%" valign="top">
       <a href="https://ngedenidze.github.io/work/sellit"><img src="public/brands/sellit/og.png" alt="Sellit preview: your site, your online store" width="100%"></a>
       <h3>Sellit</h3>
-      <p><b>AI-native ecommerce website builder</b><br>Product Engineering &amp; Design<br>June 2026 — Present</p>
+      <p><b>AI-native ecommerce website builder</b><br>Co-founder · Product Engineering &amp; Design<br>June 2026 — Present</p>
       <p>Website and online store builder for Georgia: build the shop by chat, let an AI seller answer buyers on Instagram and Messenger, and run it from ChatGPT or Claude over MCP.</p>
       <p><sub>Next.js · React 19 · TypeScript · .NET 8 · PostgreSQL · MCP</sub></p>
       <p><a href="https://ngedenidze.github.io/work/sellit"><b>Case study</b></a> · <a href="https://sellit.ge">Live site</a> · <a href="https://ngedenidze.github.io/brand-book/sellit">Brand guide</a></p>

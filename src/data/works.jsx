@@ -251,7 +251,7 @@ export const works = [
     number: '03',
     name: 'Sellit',
     href: 'https://sellit.ge',
-    role: 'Product Engineering & Design',
+    role: 'Co-founder · Product Engineering & Design',
     period: 'June 2026 — Present',
     tech: 'Next.js · React 19 · TypeScript · .NET 8 · PostgreSQL · MCP',
     title: 'AI-native ecommerce website builder',
@@ -259,7 +259,7 @@ export const works = [
     description:
       'An AI-native website and online store builder for Georgia. A seller can build the shop by chat, let an AI seller answer buyers on Instagram and Messenger, and run it all from ChatGPT or Claude. I work on the templates, the dashboard, and the store features.',
     lede:
-      'Sellit gives a Georgian shop its own website, payments, delivery, and an AI that does real work: it helps build the site, answers buyers, and prepares products for review. I work on it with a small team, across the storefront templates, the seller dashboard, and the commerce features behind them.',
+      'Sellit gives a Georgian shop its own website, payments, delivery, and an AI that does real work: it helps build the site, answers buyers, and prepares products for review. I co-founded it and work with a small team across the storefront templates, the seller dashboard, and the commerce features behind them.',
     homePanel: (
       <Showcase tall>
         <img
